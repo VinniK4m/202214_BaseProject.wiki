@@ -1,4 +1,4 @@
-#### Documentación POSTMAN
+#### Documentación POSTMAN - Colecciones
 
 | Método | Aerolíneas | Aeropuertos | Aerolíneas-Aeropuertos
 |-- | -- | -- | -- |
