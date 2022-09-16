@@ -2,6 +2,7 @@
 
 | Método | Aerolíneas | Aeropuertos | Aerolíneas-Aeropuertos
 |-- | -- | -- | -- |
+|URL | [Ver documentación En línea](https://documenter.getpostman.com/view/9248115/2s7YfSeZJ3) |[Ver documentación En línea](https://documenter.getpostman.com/view/9248115/2s7YfSeZJ6)|
 |POST | Crear una aerolínea válida. | Crear un aeropuerto válido. | Asociar un aeropuerto a una aerolínea.|
 |POST | Crear una aerolínea inválida. | Crear un aeropuerto inválido. | Asociar un aeropuerto que no existe a una aerolínea.|
 |GET | Obtener todas las aerolíneas. | Obtener todos los aeropuertos. | Obtener todos los aeropuertos que cubre una aerolínea.|
